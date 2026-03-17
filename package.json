@@ -1,0 +1,26 @@
+{
+  "name": "rizzometer",
+  "version": "1.0.0",
+  "description": "Rizzometer — How to Pick Up Girls 101. A public forum for pickup lines, jokes, and rizz-tested openers.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node src/server.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": ["rizz", "forum", "pickup-lines", "community"],
+  "license": "MIT"
+}
